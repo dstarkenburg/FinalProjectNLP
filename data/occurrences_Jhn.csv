@@ -1,0 +1,561 @@
+occ_id,verse_id,word_pos,group,strongs,label,greek_surface,lemma,gloss,kjv_phrase,key_source,kjv_chunk_idx,key_status
+Jhn.1.1#5,Jhn.1.1,5,anchor,G3056,logos (word),λόγος,λόγος,word,the Word,tag,3,ok
+Jhn.1.1#8,Jhn.1.1,8,anchor,G3056,logos (word),λόγος,λόγος,word,the Word,tag,5,ok
+Jhn.1.1#17,Jhn.1.1,17,anchor,G3056,logos (word),λόγος,λόγος,word,the Word,tag,10,ok
+Jhn.1.4#3,Jhn.1.4,3,anchor,G2222,zoe (life),ζωὴ,ζωή,life,life,tag,3,ok
+Jhn.1.4#7,Jhn.1.4,7,anchor,G2222,zoe (life),ζωὴ,ζωή,life,the life,tag,5,ok
+Jhn.1.4#10,Jhn.1.4,10,anchor,G5457,phos (light),φῶς,φῶς,light,the light,tag,7,ok
+Jhn.1.5#3,Jhn.1.5,3,anchor,G5457,phos (light),φῶς,φῶς,light,the light,tag,1,ok
+Jhn.1.7#9,Jhn.1.7,9,anchor,G5457,phos (light),φωτός,φῶς,light,the Light,tag,7,ok
+Jhn.1.7#12,Jhn.1.7,12,anchor,G4100,pisteuo (believe),πιστεύσωσιν,πιστεύω,to trust (in),might believe,tail_unique,12,ok
+Jhn.1.8#5,Jhn.1.8,5,anchor,G5457,phos (light),φῶς,φῶς,light,Light,tag,3,ok
+Jhn.1.8#11,Jhn.1.8,11,anchor,G5457,phos (light),φωτός,φῶς,light,that Light,tail_unique,8,ok
+Jhn.1.9#3,Jhn.1.9,3,anchor,G5457,phos (light),φῶς,φῶς,light,Light,tag,2,ok
+Jhn.1.9#13,Jhn.1.9,13,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tail_unique,8,ok
+Jhn.1.10#3,Jhn.1.10,3,anchor,G2889,kosmos (world),κόσμῳ,κόσμος,world,the world,tag,2,ok
+Jhn.1.10#7,Jhn.1.10,7,anchor,G2889,kosmos (world),κόσμος,κόσμος,world,the world,tag,4,ok
+Jhn.1.10#13,Jhn.1.10,13,anchor,G2889,kosmos (world),κόσμος,κόσμος,world,the world,tag,9,ok
+Jhn.1.12#12,Jhn.1.12,12,anchor,G4100,pisteuo (believe),πιστεύουσιν,πιστεύω,to trust (in),even to them that believe,tag,10,ok
+Jhn.1.13#8,Jhn.1.13,8,anchor,G4561,sarx (flesh),σαρκὸς,σάρξ,flesh,of the flesh,tag,8,ok
+Jhn.1.14#3,Jhn.1.14,3,anchor,G3056,logos (word),λόγος,λόγος,word,the Word,tag,1,ok
+Jhn.1.14#4,Jhn.1.14,4,anchor,G4561,sarx (flesh),σὰρξ,σάρξ,flesh,flesh,tag,3,ok
+Jhn.1.14#13,Jhn.1.14,13,anchor,G1391,doxa (glory),δόξαν,δόξα,glory,glory,tag,11,ok
+Jhn.1.14#15,Jhn.1.14,15,anchor,G1391,doxa (glory),δόξαν,δόξα,glory,the glory,tag,12,ok
+Jhn.1.14#23,Jhn.1.14,23,anchor,G225,aletheia (truth),ἀληθείας,ἀλήθεια,truth,truth,tail_unique,20,ok
+Jhn.1.17#11,Jhn.1.17,11,anchor,G225,aletheia (truth),ἀλήθεια,ἀλήθεια,truth,truth,tag,7,ok
+Jhn.1.29#21,Jhn.1.29,21,anchor,G266,hamartia (sin),ἁμαρτίαν,ἁμαρτία,sin,the sin,tag,14,ok
+Jhn.1.29#23,Jhn.1.29,23,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,of the world,tail_unique,15,ok
+Jhn.1.32#8,Jhn.1.32,8,anchor,G4151,pneuma (spirit),πνεῦμα,πνεῦμα,spirit/breath,the Spirit,tag,5,ok
+Jhn.1.32#15,Jhn.1.32,15,anchor,G3306,meno (abide),ἔμεινεν,μένω,to stay,it abode,tag,12,ok
+Jhn.1.33#20,Jhn.1.33,20,anchor,G4151,pneuma (spirit),πνεῦμα,πνεῦμα,spirit/breath,the Spirit,tag,16,ok
+Jhn.1.33#23,Jhn.1.33,23,anchor,G3306,meno (abide),μένον,μένω,to stay,remaining,tag,19,ok
+Jhn.1.33#31,Jhn.1.33,31,anchor,G4151,pneuma (spirit),πνεύματι,πνεῦμα,spirit/breath,Ghost,tail_unique,27,ok
+Jhn.1.38#23,Jhn.1.38,23,anchor,G3306,meno (abide),μένεις,μένω,to stay,dwellest thou,tail_unique,19,ok
+Jhn.1.39#11,Jhn.1.39,11,anchor,G3306,meno (abide),μένει,μένω,to stay,he dwelt,tag,9,ok
+Jhn.1.39#15,Jhn.1.39,15,anchor,G3306,meno (abide),ἔμειναν,μένω,to stay,abode,tag,11,ok
+Jhn.1.50#15,Jhn.1.50,15,anchor,G4100,pisteuo (believe),πιστεύεις,πιστεύω,to trust (in),believest thou,tag,12,ok
+Jhn.2.11#16,Jhn.2.11,16,anchor,G1391,doxa (glory),δόξαν,δόξα,glory,glory,tag,11,ok
+Jhn.2.11#19,Jhn.2.11,19,anchor,G4100,pisteuo (believe),ἐπίστευσαν,πιστεύω,to trust (in),believed,tag,15,ok
+Jhn.2.12#21,Jhn.2.12,21,anchor,G3306,meno (abide),ἔμειναν,μένω,to stay,they continued,tag,16,ok
+Jhn.2.16#13,Jhn.2.16,13,control,G3624,oikos (house),οἶκον,οἶκος,house,house,tag,11,ok
+Jhn.2.16#17,Jhn.2.16,17,control,G3624,oikos (house),οἶκον,οἶκος,house,an house,tag,12,ok
+Jhn.2.17#12,Jhn.2.17,12,control,G3624,oikos (house),οἴκου,οἶκος,house,house,tag,9,ok
+Jhn.2.22#15,Jhn.2.22,15,anchor,G4100,pisteuo (believe),ἐπίστευσαν,πιστεύω,to trust (in),they believed,tag,13,ok
+Jhn.2.22#20,Jhn.2.22,20,anchor,G3056,logos (word),λόγῳ,λόγος,word,the word,tag,16,ok
+Jhn.2.23#14,Jhn.2.23,14,anchor,G4100,pisteuo (believe),ἐπίστευσαν,πιστεύω,to trust (in),believed,tag,10,ok
+Jhn.2.24#6,Jhn.2.24,6,anchor,G4100,pisteuo (believe),ἐπίστευεν,πιστεύω,to trust (in),did,tag,2,count_mismatch
+Jhn.3.5#15,Jhn.3.5,15,anchor,G4151,pneuma (spirit),πνεύματος,πνεῦμα,spirit/breath,of the Spirit,tag,12,ok
+Jhn.3.6#5,Jhn.3.6,5,anchor,G4561,sarx (flesh),σαρκὸς,σάρξ,flesh,the flesh,tag,2,ok
+Jhn.3.6#6,Jhn.3.6,6,anchor,G4561,sarx (flesh),σάρξ,σάρξ,flesh,flesh,tag,4,ok
+Jhn.3.6#13,Jhn.3.6,13,anchor,G4151,pneuma (spirit),πνεύματος,πνεῦμα,spirit/breath,the Spirit,tag,8,ok
+Jhn.3.6#14,Jhn.3.6,14,anchor,G4151,pneuma (spirit),πνεῦμά,πνεῦμα,spirit/breath,spirit,tail_unique,10,ok
+Jhn.3.8#2,Jhn.3.8,2,anchor,G4151,pneuma (spirit),πνεῦμα,πνεῦμα,spirit/breath,The wind,tag,0,ok
+Jhn.3.8#26,Jhn.3.8,26,anchor,G4151,pneuma (spirit),πνεύματος,πνεῦμα,spirit/breath,the Spirit,tail_last,22,ok
+Jhn.3.12#8,Jhn.3.12,8,anchor,G4100,pisteuo (believe),πιστεύετε,πιστεύω,to trust (in),ye believe,tag,5,ok
+Jhn.3.12#15,Jhn.3.12,15,anchor,G4100,pisteuo (believe),πιστεύσετε,πιστεύω,to trust (in),shall ye believe,tag,8,ok
+Jhn.3.15#4,Jhn.3.15,4,anchor,G4100,pisteuo (believe),πιστεύων,πιστεύω,to trust (in),believeth,tag,2,ok
+Jhn.3.15#11,Jhn.3.15,11,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tail_unique,11,ok
+Jhn.3.16#3,Jhn.3.16,3,anchor,G25,"agapao (love, v.)",ἠγάπησεν,ἀγαπάω,to love,loved,tag,3,ok
+Jhn.3.16#7,Jhn.3.16,7,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tag,4,ok
+Jhn.3.16#18,Jhn.3.16,18,anchor,G4100,pisteuo (believe),πιστεύων,πιστεύω,to trust (in),believeth,tag,12,ok
+Jhn.3.16#25,Jhn.3.16,25,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tail_unique,21,ok
+Jhn.3.17#11,Jhn.3.17,11,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tag,7,ok
+Jhn.3.17#15,Jhn.3.17,15,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tag,10,ok
+Jhn.3.17#20,Jhn.3.17,20,anchor,G2889,kosmos (world),κόσμος,κόσμος,world,the world,tag,13,ok
+Jhn.3.18#2,Jhn.3.18,2,anchor,G4100,pisteuo (believe),πιστεύων,πιστεύω,to trust (in),He that believeth,tag,0,count_mismatch
+Jhn.3.18#10,Jhn.3.18,10,anchor,G4100,pisteuo (believe),πιστεύων,πιστεύω,to trust (in),he that believeth,tag,7,count_mismatch
+Jhn.3.18#15,Jhn.3.18,15,anchor,G4100,pisteuo (believe),πεπίστευκεν,πιστεύω,to trust (in),he hath,tag,12,count_mismatch
+Jhn.3.19#8,Jhn.3.19,8,anchor,G5457,phos (light),φῶς,φῶς,light,light,tag,5,ok
+Jhn.3.19#12,Jhn.3.19,12,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tag,8,ok
+Jhn.3.19#14,Jhn.3.19,14,anchor,G25,"agapao (love, v.)",ἠγάπησαν,ἀγαπάω,to love,loved,tag,11,ok
+Jhn.3.19#22,Jhn.3.19,22,anchor,G5457,phos (light),φῶς,φῶς,light,light,tag,15,ok
+Jhn.3.20#8,Jhn.3.20,8,anchor,G5457,phos (light),φῶς,φῶς,light,the light,tag,5,ok
+Jhn.3.20#14,Jhn.3.20,14,anchor,G5457,phos (light),φῶς,φῶς,light,the light,tag,9,ok
+Jhn.3.21#5,Jhn.3.21,5,anchor,G225,aletheia (truth),ἀλήθειαν,ἀλήθεια,truth,truth,tag,2,ok
+Jhn.3.21#9,Jhn.3.21,9,anchor,G5457,phos (light),φῶς,φῶς,light,the light,tag,5,ok
+Jhn.3.29#17,Jhn.3.29,17,anchor,G5479,chara (joy),χαρᾷ,χαρά,joy,greatly,tag,13,ok
+Jhn.3.29#27,Jhn.3.29,27,anchor,G5479,chara (joy),χαρὰ,χαρά,joy,joy,tag,19,ok
+Jhn.3.34#19,Jhn.3.34,19,anchor,G4151,pneuma (spirit),πνεῦμα,πνεῦμα,spirit/breath,the Spirit,tag,11,ok
+Jhn.3.35#3,Jhn.3.35,3,anchor,G25,"agapao (love, v.)",ἀγαπᾷ,ἀγαπάω,to love,loveth,tag,1,ok
+Jhn.3.35#11,Jhn.3.35,11,control,G5495,cheir (hand),χειρὶ,χείρ,hand,hand,tail_unique,8,ok
+Jhn.3.36#2,Jhn.3.36,2,anchor,G4100,pisteuo (believe),πιστεύων,πιστεύω,to trust (in),He that believeth,tag,0,ok
+Jhn.3.36#7,Jhn.3.36,7,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tag,5,ok
+Jhn.3.36#16,Jhn.3.36,16,anchor,G2222,zoe (life),ζωήν,ζωή,life,life,tag,12,ok
+Jhn.3.36#22,Jhn.3.36,22,anchor,G3306,meno (abide),μένει,μένω,to stay,abideth,tag,16,ok
+Jhn.4.14#31,Jhn.4.14,31,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tail_unique,25,ok
+Jhn.4.20#17,Jhn.4.20,17,control,G5117,topos (place),τόπος,τόπος,place,the place,tag,13,ok
+Jhn.4.21#5,Jhn.4.21,5,anchor,G4100,pisteuo (believe),πίστευέ,πιστεύω,to trust (in),believe,tag,4,ok
+Jhn.4.23#15,Jhn.4.23,15,anchor,G4151,pneuma (spirit),πνεύματι,πνεῦμα,spirit/breath,spirit,tag,12,ok
+Jhn.4.23#17,Jhn.4.23,17,anchor,G225,aletheia (truth),ἀληθείᾳ,ἀλήθεια,truth,in truth,tag,14,ok
+Jhn.4.24#1,Jhn.4.24,1,anchor,G4151,pneuma (spirit),πνεῦμα,πνεῦμα,spirit/breath,is a Spirit,tag,1,ok
+Jhn.4.24#9,Jhn.4.24,9,anchor,G4151,pneuma (spirit),πνεύματι,πνεῦμα,spirit/breath,spirit,tag,8,ok
+Jhn.4.24#11,Jhn.4.24,11,anchor,G225,aletheia (truth),ἀληθείᾳ,ἀλήθεια,truth,in truth,tail_unique,10,ok
+Jhn.4.35#17,Jhn.4.35,17,control,G3788,ophthalmos (eye),ὀφθαλμοὺς,ὀφθαλμός,eye,eyes,tag,15,ok
+Jhn.4.36#10,Jhn.4.36,10,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tag,8,ok
+Jhn.4.37#5,Jhn.4.37,5,anchor,G3056,logos (word),λόγος,λόγος,word,that saying,tag,3,ok
+Jhn.4.39#7,Jhn.4.39,7,anchor,G4100,pisteuo (believe),ἐπίστευσαν,πιστεύω,to trust (in),believed,tag,6,ok
+Jhn.4.39#14,Jhn.4.39,14,anchor,G3056,logos (word),λόγον,λόγος,word,the saying,tag,10,ok
+Jhn.4.40#10,Jhn.4.40,10,anchor,G3306,meno (abide),μεῖναι,μένω,to stay,that he would tarry,tag,8,ok
+Jhn.4.40#14,Jhn.4.40,14,anchor,G3306,meno (abide),ἔμεινεν,μένω,to stay,he abode,tag,12,ok
+Jhn.4.41#4,Jhn.4.41,4,anchor,G4100,pisteuo (believe),ἐπίστευσαν,πιστεύω,to trust (in),believed,tag,3,ok
+Jhn.4.41#7,Jhn.4.41,7,anchor,G3056,logos (word),λόγον,λόγος,word,word,tail_last,6,ok
+Jhn.4.42#11,Jhn.4.42,11,anchor,G4100,pisteuo (believe),πιστεύομεν,πιστεύω,to trust (in),we believe,tag,4,ok
+Jhn.4.42#24,Jhn.4.42,24,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,of the world,tail_last,20,ok
+Jhn.4.48#15,Jhn.4.48,15,anchor,G4100,pisteuo (believe),πιστεύσητε,πιστεύω,to trust (in),ye will,tag,10,ok
+Jhn.4.50#11,Jhn.4.50,11,anchor,G4100,pisteuo (believe),ἐπίστευσεν,πιστεύω,to trust (in),believed,tag,9,ok
+Jhn.4.50#15,Jhn.4.50,15,anchor,G3056,logos (word),λόγῳ,λόγος,word,the word,tag,10,ok
+Jhn.4.53#22,Jhn.4.53,22,anchor,G4100,pisteuo (believe),ἐπίστευσεν,πιστεύω,to trust (in),believed,tag,17,ok
+Jhn.4.53#26,Jhn.4.53,26,control,G3614,oikia (house),οἰκία,οἰκία,home,house,tail_unique,21,ok
+Jhn.5.13#16,Jhn.5.13,16,control,G5117,topos (place),τόπῳ,τόπος,place,that place,tail_unique,12,ok
+Jhn.5.20#4,Jhn.5.20,4,anchor,G5368,"phileo (love, v.)",φιλεῖ,φιλέω,to love,loveth,tag,2,ok
+Jhn.5.24#8,Jhn.5.24,8,anchor,G3056,logos (word),λόγον,λόγος,word,word,tag,6,ok
+Jhn.5.24#12,Jhn.5.24,12,anchor,G4100,pisteuo (believe),πιστεύων,πιστεύω,to trust (in),believeth,tag,8,ok
+Jhn.5.24#17,Jhn.5.24,17,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tag,13,ok
+Jhn.5.24#31,Jhn.5.24,31,anchor,G2222,zoe (life),ζωήν,ζωή,life,life,tail_unique,25,ok
+Jhn.5.26#6,Jhn.5.26,6,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tag,4,ok
+Jhn.5.26#14,Jhn.5.26,14,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tag,11,ok
+Jhn.5.29#9,Jhn.5.29,9,anchor,G2222,zoe (life),ζωῆς,ζωή,life,of life,tag,6,ok
+Jhn.5.33#8,Jhn.5.33,8,anchor,G225,aletheia (truth),ἀληθείᾳ,ἀλήθεια,truth,unto the truth,tail_unique,6,ok
+Jhn.5.35#17,Jhn.5.35,17,anchor,G5457,phos (light),φωτὶ,φῶς,light,light,tail_unique,14,ok
+Jhn.5.38#3,Jhn.5.38,3,anchor,G3056,logos (word),λόγον,λόγος,word,word,tag,4,ok
+Jhn.5.38#9,Jhn.5.38,9,anchor,G3306,meno (abide),μένοντα,μένω,to stay,abiding,tag,5,ok
+Jhn.5.38#17,Jhn.5.38,17,anchor,G4100,pisteuo (believe),πιστεύετε,πιστεύω,to trust (in),believe,tag,13,ok
+Jhn.5.39#9,Jhn.5.39,9,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tag,9,ok
+Jhn.5.40#8,Jhn.5.40,8,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tail_unique,8,ok
+Jhn.5.41#1,Jhn.5.41,1,anchor,G1391,doxa (glory),δόξαν,δόξα,glory,honour,tag,2,ok
+Jhn.5.42#6,Jhn.5.42,6,anchor,G26,"agape (love, n.)",ἀγάπην,ἀγάπη,love,the love,tag,6,ok
+Jhn.5.44#4,Jhn.5.44,4,anchor,G4100,pisteuo (believe),πιστεῦσαι,πιστεύω,to trust (in),believe,tag,3,ok
+Jhn.5.44#5,Jhn.5.44,5,anchor,G1391,doxa (glory),δόξαν,δόξα,glory,honour,tag,5,ok
+Jhn.5.44#11,Jhn.5.44,11,anchor,G1391,doxa (glory),δόξαν,δόξα,glory,the honour,tag,10,ok
+Jhn.5.46#3,Jhn.5.46,3,anchor,G4100,pisteuo (believe),ἐπιστεύετε,πιστεύω,to trust (in),had ye believed,tag,1,ok
+Jhn.5.46#5,Jhn.5.46,5,anchor,G4100,pisteuo (believe),ἐπιστεύετε,πιστεύω,to trust (in),ye would have believed,tag,3,ok
+Jhn.5.47#7,Jhn.5.47,7,anchor,G4100,pisteuo (believe),πιστεύετε,πιστεύω,to trust (in),ye believe,tag,2,ok
+Jhn.5.47#12,Jhn.5.47,12,anchor,G4100,pisteuo (believe),πιστεύσετε,πιστεύω,to trust (in),shall ye believe,tag,7,ok
+Jhn.6.5#4,Jhn.6.5,4,control,G3788,ophthalmos (eye),ὀφθαλμοὺς,ὀφθαλμός,eye,his eyes,tag,3,ok
+Jhn.6.10#15,Jhn.6.10,15,control,G5117,topos (place),τόπῳ,τόπος,place,the place,tag,11,ok
+Jhn.6.14#21,Jhn.6.14,21,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tail_unique,14,ok
+Jhn.6.17#5,Jhn.6.17,5,control,G4143,ploion (boat),πλοῖον,πλοῖον,boat,a ship,tag,3,ok
+Jhn.6.19#19,Jhn.6.19,19,control,G4143,ploion (boat),πλοίου,πλοῖον,boat,unto the ship,tag,16,ok
+Jhn.6.21#7,Jhn.6.21,7,control,G4143,ploion (boat),πλοῖον,πλοῖον,boat,the ship,tag,5,ok
+Jhn.6.21#12,Jhn.6.21,12,control,G4143,ploion (boat),πλοῖον,πλοῖον,boat,the ship,tag,8,ok
+Jhn.6.22#38,Jhn.6.22,38,control,G4143,ploion (boat),πλοῖον,πλοῖον,boat,,,,missing
+Jhn.6.23#9,Jhn.6.23,9,control,G5117,topos (place),τόπου,τόπος,place,unto the place,tag,7,ok
+Jhn.6.27#11,Jhn.6.27,11,anchor,G3306,meno (abide),μένουσαν,μένω,to stay,endureth,tag,8,ok
+Jhn.6.27#13,Jhn.6.27,13,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tag,11,ok
+Jhn.6.29#14,Jhn.6.29,14,anchor,G4100,pisteuo (believe),πιστεύητε,πιστεύω,to trust (in),ye believe,tag,10,ok
+Jhn.6.30#12,Jhn.6.30,12,anchor,G4100,pisteuo (believe),πιστεύσωμέν,πιστεύω,to trust (in),believe,tag,11,ok
+Jhn.6.33#13,Jhn.6.33,13,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tag,10,ok
+Jhn.6.33#16,Jhn.6.33,16,anchor,G2889,kosmos (world),κόσμῳ,κόσμος,world,unto the world,tail_unique,11,ok
+Jhn.6.35#11,Jhn.6.35,11,anchor,G2222,zoe (life),ζωῆς,ζωή,life,of life,tag,7,ok
+Jhn.6.35#21,Jhn.6.35,21,anchor,G4100,pisteuo (believe),πιστεύων,πιστεύω,to trust (in),he that believeth,tag,14,ok
+Jhn.6.36#10,Jhn.6.36,10,anchor,G4100,pisteuo (believe),πιστεύετε,πιστεύω,to trust (in),believe,tag,9,ok
+Jhn.6.40#16,Jhn.6.40,16,anchor,G4100,pisteuo (believe),πιστεύων,πιστεύω,to trust (in),believeth,tag,12,ok
+Jhn.6.40#20,Jhn.6.40,20,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tag,17,ok
+Jhn.6.47#6,Jhn.6.47,6,anchor,G4100,pisteuo (believe),πιστεύων,πιστεύω,to trust (in),He that believeth,tag,4,ok
+Jhn.6.47#10,Jhn.6.47,10,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tail_unique,9,ok
+Jhn.6.48#6,Jhn.6.48,6,anchor,G2222,zoe (life),ζωῆς,ζωή,life,of life,tail_unique,3,ok
+Jhn.6.51#31,Jhn.6.51,31,anchor,G4561,sarx (flesh),σάρξ,σάρξ,flesh,flesh,tag,24,ok
+Jhn.6.51#40,Jhn.6.51,40,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,of the world,tail_unique,30,ok
+Jhn.6.51#41,Jhn.6.51,41,anchor,G2222,zoe (life),ζωῆς,ζωή,life,the life,tag,29,ok
+Jhn.6.52#14,Jhn.6.52,14,anchor,G4561,sarx (flesh),σάρκα,σάρξ,flesh,his flesh,tag,11,ok
+Jhn.6.53#14,Jhn.6.53,14,anchor,G4561,sarx (flesh),σάρκα,σάρξ,flesh,the flesh,tag,10,ok
+Jhn.6.53#26,Jhn.6.53,26,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tag,19,ok
+Jhn.6.54#5,Jhn.6.54,5,anchor,G4561,sarx (flesh),σάρκα,σάρξ,flesh,flesh,tag,2,ok
+Jhn.6.54#12,Jhn.6.54,12,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tag,9,ok
+Jhn.6.55#3,Jhn.6.55,3,anchor,G4561,sarx (flesh),σάρξ,σάρξ,flesh,flesh,tag,2,ok
+Jhn.6.56#5,Jhn.6.56,5,anchor,G4561,sarx (flesh),σάρκα,σάρξ,flesh,flesh,tag,2,ok
+Jhn.6.56#13,Jhn.6.56,13,anchor,G3306,meno (abide),μένει,μένω,to stay,dwelleth,tag,7,ok
+Jhn.6.60#12,Jhn.6.60,12,anchor,G3056,logos (word),λόγος,λόγος,word,saying,tag,10,ok
+Jhn.6.63#2,Jhn.6.63,2,anchor,G4151,pneuma (spirit),πνεῦμά,πνεῦμα,spirit/breath,the spirit,tag,1,ok
+Jhn.6.63#7,Jhn.6.63,7,anchor,G4561,sarx (flesh),σὰρξ,σάρξ,flesh,the flesh,tag,3,ok
+Jhn.6.63#17,Jhn.6.63,17,anchor,G4151,pneuma (spirit),πνεῦμά,πνεῦμα,spirit/breath,spirit,tag,12,ok
+Jhn.6.63#20,Jhn.6.63,20,anchor,G2222,zoe (life),ζωή,ζωή,life,life,tail_unique,15,ok
+Jhn.6.64#8,Jhn.6.64,8,anchor,G4100,pisteuo (believe),πιστεύουσιν,πιστεύω,to trust (in),believe,tag,6,ok
+Jhn.6.64#19,Jhn.6.64,19,anchor,G4100,pisteuo (believe),πιστεύοντες,πιστεύω,to trust (in),that believed,tag,15,ok
+Jhn.6.68#11,Jhn.6.68,11,anchor,G2222,zoe (life),ζωῆς,ζωή,life,life,tail_unique,12,ok
+Jhn.6.69#3,Jhn.6.69,3,anchor,G4100,pisteuo (believe),πεπιστεύκαμεν,πιστεύω,to trust (in),believe,tag,2,ok
+Jhn.7.4#19,Jhn.7.4,19,anchor,G2889,kosmos (world),κόσμῳ,κόσμος,world,to the world,tail_unique,16,ok
+Jhn.7.5#6,Jhn.7.5,6,anchor,G4100,pisteuo (believe),ἐπίστευον,πιστεύω,to trust (in),did,tag,2,count_mismatch
+Jhn.7.7#4,Jhn.7.7,4,anchor,G2889,kosmos (world),κόσμος,κόσμος,world,The world,tag,0,ok
+Jhn.7.9#5,Jhn.7.9,5,anchor,G3306,meno (abide),ἔμεινεν,μένω,to stay,he abode,tag,4,ok
+Jhn.7.18#6,Jhn.7.18,6,anchor,G1391,doxa (glory),δόξαν,δόξα,glory,glory,tag,5,ok
+Jhn.7.18#14,Jhn.7.18,14,anchor,G1391,doxa (glory),δόξαν,δόξα,glory,his glory,tag,8,ok
+Jhn.7.30#11,Jhn.7.30,11,control,G5495,cheir (hand),χεῖρα,χείρ,hand,hands,tag,7,ok
+Jhn.7.31#6,Jhn.7.31,6,anchor,G4100,pisteuo (believe),ἐπίστευσαν,πιστεύω,to trust (in),believed,tag,4,ok
+Jhn.7.36#4,Jhn.7.36,4,anchor,G3056,logos (word),λόγος,λόγος,word,manner of saying,tag,1,ok
+Jhn.7.38#2,Jhn.7.38,2,anchor,G4100,pisteuo (believe),πιστεύων,πιστεύω,to trust (in),He that believeth,tag,0,ok
+Jhn.7.39#6,Jhn.7.39,6,anchor,G4151,pneuma (spirit),πνεύματος,πνεῦμα,spirit/breath,the Spirit,tag,4,ok
+Jhn.7.39#11,Jhn.7.39,11,anchor,G4100,pisteuo (believe),πιστεύσαντες,πιστεύω,to trust (in),they that believe,tag,6,ok
+Jhn.7.39#17,Jhn.7.39,17,anchor,G4151,pneuma (spirit),πνεῦμα,πνεῦμα,spirit/breath,Ghost,tag,13,ok
+Jhn.7.40#8,Jhn.7.40,8,anchor,G3056,logos (word),λόγων,λόγος,word,this saying,tag,5,ok
+Jhn.7.44#14,Jhn.7.44,14,control,G5495,cheir (hand),χεῖρας,χείρ,hand,hands,tag,10,ok
+Jhn.7.48#6,Jhn.7.48,6,anchor,G4100,pisteuo (believe),ἐπίστευσεν,πιστεύω,to trust (in),believed,tag,6,ok
+Jhn.7.53#6,Jhn.7.53,6,control,G3624,oikos (house),οἶκον,οἶκος,house,house,tail_unique,5,ok
+Jhn.8.12#11,Jhn.8.12,11,anchor,G5457,phos (light),φῶς,φῶς,light,the light,tag,8,ok
+Jhn.8.12#13,Jhn.8.12,13,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,of the world,tag,9,ok
+Jhn.8.12#26,Jhn.8.12,26,anchor,G5457,phos (light),φῶς,φῶς,light,the light,tag,19,ok
+Jhn.8.12#28,Jhn.8.12,28,anchor,G2222,zoe (life),ζωῆς,ζωή,life,of life,tail_unique,20,ok
+Jhn.8.15#4,Jhn.8.15,4,anchor,G4561,sarx (flesh),σάρκα,σάρξ,flesh,the flesh,tag,3,ok
+Jhn.8.21#15,Jhn.8.21,15,anchor,G266,hamartia (sin),ἁμαρτίᾳ,ἁμαρτία,sin,sins,tag,14,ok
+Jhn.8.23#18,Jhn.8.23,18,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,world,tag,15,ok
+Jhn.8.23#25,Jhn.8.23,25,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,world,tail_unique,21,ok
+Jhn.8.24#8,Jhn.8.24,8,anchor,G266,hamartia (sin),ἁμαρτίαις,ἁμαρτία,sin,sins,tag,7,ok
+Jhn.8.24#13,Jhn.8.24,13,anchor,G4100,pisteuo (believe),πιστεύσητε,πιστεύω,to trust (in),ye believe,tag,10,ok
+Jhn.8.24#20,Jhn.8.24,20,anchor,G266,hamartia (sin),ἁμαρτίαις,ἁμαρτία,sin,sins,tail_unique,18,ok
+Jhn.8.26#23,Jhn.8.26,23,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tag,15,ok
+Jhn.8.30#5,Jhn.8.30,5,anchor,G4100,pisteuo (believe),ἐπίστευσαν,πιστεύω,to trust (in),believed,tag,4,ok
+Jhn.8.31#7,Jhn.8.31,7,anchor,G4100,pisteuo (believe),πεπιστευκότας,πιστεύω,to trust (in),believed,tag,6,ok
+Jhn.8.31#12,Jhn.8.31,12,anchor,G3306,meno (abide),μείνητε,μένω,to stay,continue,tag,10,ok
+Jhn.8.31#15,Jhn.8.31,15,anchor,G3056,logos (word),λόγῳ,λόγος,word,word,tag,13,ok
+Jhn.8.32#4,Jhn.8.32,4,anchor,G225,aletheia (truth),ἀλήθειαν,ἀλήθεια,truth,the truth,tag,2,ok
+Jhn.8.32#7,Jhn.8.32,7,anchor,G225,aletheia (truth),ἀλήθεια,ἀλήθεια,truth,the truth,tag,4,ok
+Jhn.8.34#14,Jhn.8.34,14,anchor,G266,hamartia (sin),ἁμαρτίαν,ἁμαρτία,sin,sin,tag,9,ok
+Jhn.8.34#18,Jhn.8.34,18,anchor,G266,hamartia (sin),ἁμαρτίας,ἁμαρτία,sin,of sin,tail_unique,12,ok
+Jhn.8.35#5,Jhn.8.35,5,anchor,G3306,meno (abide),μένει,μένω,to stay,abideth,tag,2,ok
+Jhn.8.35#8,Jhn.8.35,8,control,G3614,oikia (house),οἰκίᾳ,οἰκία,home,the house,tag,5,ok
+Jhn.8.35#15,Jhn.8.35,15,anchor,G3306,meno (abide),μένει,μένω,to stay,abideth,tag,9,ok
+Jhn.8.37#12,Jhn.8.37,12,anchor,G3056,logos (word),λόγος,λόγος,word,word,tag,11,ok
+Jhn.8.40#9,Jhn.8.40,9,anchor,G225,aletheia (truth),ἀλήθειαν,ἀλήθεια,truth,the truth,tag,9,ok
+Jhn.8.42#12,Jhn.8.42,12,anchor,G25,"agapao (love, v.)",ἠγαπᾶτε,ἀγαπάω,to love,love,tag,9,ok
+Jhn.8.43#14,Jhn.8.43,14,anchor,G3056,logos (word),λόγον,λόγος,word,word,tail_unique,10,ok
+Jhn.8.44#24,Jhn.8.44,24,anchor,G225,aletheia (truth),ἀληθείᾳ,ἀλήθεια,truth,the truth,tag,20,ok
+Jhn.8.44#30,Jhn.8.44,30,anchor,G225,aletheia (truth),ἀλήθεια,ἀλήθεια,truth,truth,tag,24,ok
+Jhn.8.45#5,Jhn.8.45,5,anchor,G225,aletheia (truth),ἀλήθειαν,ἀλήθεια,truth,you the truth,tag,4,ok
+Jhn.8.45#8,Jhn.8.45,8,anchor,G4100,pisteuo (believe),πιστεύετέ,πιστεύω,to trust (in),ye believe,tag,5,ok
+Jhn.8.46#7,Jhn.8.46,7,anchor,G266,hamartia (sin),ἁμαρτίας,ἁμαρτία,sin,sin,tag,6,ok
+Jhn.8.46#10,Jhn.8.46,10,anchor,G225,aletheia (truth),ἀλήθειαν,ἀλήθεια,truth,the truth,tag,10,ok
+Jhn.8.46#16,Jhn.8.46,16,anchor,G4100,pisteuo (believe),πιστεύετέ,πιστεύω,to trust (in),do,tag,12,count_mismatch
+Jhn.8.50#6,Jhn.8.50,6,anchor,G1391,doxa (glory),δόξαν,δόξα,glory,glory,tag,5,ok
+Jhn.8.51#9,Jhn.8.51,9,anchor,G3056,logos (word),λόγον,λόγος,word,saying,tag,8,ok
+Jhn.8.52#22,Jhn.8.52,22,anchor,G3056,logos (word),λόγον,λόγος,word,saying,tag,20,ok
+Jhn.8.54#8,Jhn.8.54,8,anchor,G1391,doxa (glory),δόξα,δόξα,glory,honour,tag,7,ok
+Jhn.8.55#24,Jhn.8.55,24,anchor,G3056,logos (word),λόγον,λόγος,word,saying,tail_last,25,ok
+Jhn.9.5#4,Jhn.9.5,4,anchor,G2889,kosmos (world),κόσμῳ,κόσμος,world,the world,tag,3,ok
+Jhn.9.5#6,Jhn.9.5,6,anchor,G5457,phos (light),φῶς,φῶς,light,the light,tag,5,ok
+Jhn.9.5#9,Jhn.9.5,9,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,of the world,tail_unique,6,ok
+Jhn.9.6#18,Jhn.9.6,18,control,G3788,ophthalmos (eye),ὀφθαλμοὺς,ὀφθαλμός,eye,the eyes,tag,11,ok
+Jhn.9.10#9,Jhn.9.10,9,control,G3788,ophthalmos (eye),ὀφθαλμοί,ὀφθαλμός,eye,eyes,tag,6,ok
+Jhn.9.11#16,Jhn.9.11,16,control,G3788,ophthalmos (eye),ὀφθαλμοὺς,ὀφθαλμός,eye,eyes,tag,12,ok
+Jhn.9.14#17,Jhn.9.14,17,control,G3788,ophthalmos (eye),ὀφθαλμούς,ὀφθαλμός,eye,eyes,tail_unique,10,ok
+Jhn.9.15#19,Jhn.9.15,19,control,G3788,ophthalmos (eye),ὀφθαλμοὺς,ὀφθαλμός,eye,eyes,tag,14,ok
+Jhn.9.17#15,Jhn.9.17,15,control,G3788,ophthalmos (eye),ὀφθαλμούς,ὀφθαλμός,eye,eyes,tag,11,ok
+Jhn.9.18#2,Jhn.9.18,2,anchor,G4100,pisteuo (believe),ἐπίστευσαν,πιστεύω,to trust (in),did,tag,2,count_mismatch
+Jhn.9.21#12,Jhn.9.21,12,control,G3788,ophthalmos (eye),ὀφθαλμοὺς,ὀφθαλμός,eye,eyes,tag,11,ok
+Jhn.9.24#14,Jhn.9.24,14,anchor,G1391,doxa (glory),δόξαν,δόξα,glory,the praise,tag,12,ok
+Jhn.9.26#12,Jhn.9.26,12,control,G3788,ophthalmos (eye),ὀφθαλμούς,ὀφθαλμός,eye,eyes,tail_unique,10,ok
+Jhn.9.30#23,Jhn.9.30,23,control,G3788,ophthalmos (eye),ὀφθαλμούς,ὀφθαλμός,eye,eyes,tail_last,18,ok
+Jhn.9.32#9,Jhn.9.32,9,control,G3788,ophthalmos (eye),ὀφθαλμοὺς,ὀφθαλμός,eye,the eyes,tag,8,ok
+Jhn.9.34#6,Jhn.9.34,6,anchor,G266,hamartia (sin),ἁμαρτίαις,ἁμαρτία,sin,sins,tag,9,ok
+Jhn.9.35#14,Jhn.9.35,14,anchor,G4100,pisteuo (believe),πιστεύεις,πιστεύω,to trust (in),Dost,tag,11,count_mismatch
+Jhn.9.36#10,Jhn.9.36,10,anchor,G4100,pisteuo (believe),πιστεύσω,πιστεύω,to trust (in),I might believe,tag,8,ok
+Jhn.9.38#4,Jhn.9.38,4,anchor,G4100,pisteuo (believe),πιστεύω,πιστεύω,to trust (in),I believe,tag,3,ok
+Jhn.9.39#10,Jhn.9.39,10,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,world,tag,9,ok
+Jhn.9.41#11,Jhn.9.41,11,anchor,G266,hamartia (sin),ἁμαρτίαν,ἁμαρτία,sin,sin,tag,9,ok
+Jhn.9.41#19,Jhn.9.41,19,anchor,G266,hamartia (sin),ἁμαρτία,ἁμαρτία,sin,sin,tag,16,ok
+Jhn.9.41#21,Jhn.9.41,21,anchor,G3306,meno (abide),μένει,μένω,to stay,remaineth,tail_unique,17,ok
+Jhn.10.10#16,Jhn.10.10,16,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tag,14,ok
+Jhn.10.17#6,Jhn.10.17,6,anchor,G25,"agapao (love, v.)",ἀγαπᾷ,ἀγαπάω,to love,doth,tag,1,count_mismatch
+Jhn.10.19#10,Jhn.10.19,10,anchor,G3056,logos (word),λόγους,λόγος,word,sayings,tail_unique,8,ok
+Jhn.10.21#14,Jhn.10.21,14,control,G3788,ophthalmos (eye),ὀφθαλμοὺς,ὀφθαλμός,eye,the eyes,tag,10,ok
+Jhn.10.25#9,Jhn.10.25,9,anchor,G4100,pisteuo (believe),πιστεύετε,πιστεύω,to trust (in),ye believed,tag,6,ok
+Jhn.10.26#4,Jhn.10.26,4,anchor,G4100,pisteuo (believe),πιστεύετε,πιστεύω,to trust (in),believe,tag,2,ok
+Jhn.10.28#4,Jhn.10.28,4,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tag,4,ok
+Jhn.10.28#20,Jhn.10.28,20,control,G5495,cheir (hand),χειρός,χείρ,hand,hand,tail_unique,16,ok
+Jhn.10.29#16,Jhn.10.29,16,control,G5495,cheir (hand),χειρὸς,χείρ,hand,hand,tail_last,15,ok
+Jhn.10.35#8,Jhn.10.35,8,anchor,G3056,logos (word),λόγος,λόγος,word,the word,tag,6,ok
+Jhn.10.36#9,Jhn.10.36,9,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tag,8,ok
+Jhn.10.37#10,Jhn.10.37,10,anchor,G4100,pisteuo (believe),πιστεύετέ,πιστεύω,to trust (in),believe,tag,6,ok
+Jhn.10.38#7,Jhn.10.38,7,anchor,G4100,pisteuo (believe),πιστεύητε,πιστεύω,to trust (in),ye believe,tag,4,count_mismatch
+Jhn.10.38#10,Jhn.10.38,10,anchor,G4100,pisteuo (believe),πιστεύετε,πιστεύω,to trust (in),believe,tag,7,count_mismatch
+Jhn.10.39#10,Jhn.10.39,10,control,G5495,cheir (hand),χειρὸς,χείρ,hand,hand,tail_unique,9,ok
+Jhn.10.40#9,Jhn.10.40,9,control,G5117,topos (place),τόπον,τόπος,place,the place,tag,6,ok
+Jhn.10.40#17,Jhn.10.40,17,anchor,G3306,meno (abide),ἔμεινεν,μένω,to stay,he abode,tail_unique,13,ok
+Jhn.10.42#3,Jhn.10.42,3,anchor,G4100,pisteuo (believe),ἐπίστευσαν,πιστεύω,to trust (in),believed,tag,2,ok
+Jhn.11.2#12,Jhn.11.2,12,control,G4228,pous (foot),πόδας,πούς,foot,feet,tag,10,ok
+Jhn.11.3#11,Jhn.11.3,11,anchor,G5368,"phileo (love, v.)",φιλεῖς,φιλέω,to love,thou lovest,tag,9,ok
+Jhn.11.4#16,Jhn.11.4,16,anchor,G1391,doxa (glory),δόξης,δόξα,glory,the glory,tag,12,ok
+Jhn.11.5#1,Jhn.11.5,1,anchor,G25,"agapao (love, v.)",Ἠγάπα,ἀγαπάω,to love,loved,tag,2,ok
+Jhn.11.6#8,Jhn.11.6,8,anchor,G3306,meno (abide),ἔμεινεν,μένω,to stay,he abode,tag,5,ok
+Jhn.11.6#12,Jhn.11.6,12,control,G5117,topos (place),τόπῳ,τόπος,place,the same place,tag,10,ok
+Jhn.11.9#20,Jhn.11.9,20,anchor,G5457,phos (light),φῶς,φῶς,light,the light,tag,16,ok
+Jhn.11.9#22,Jhn.11.9,22,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,world,tail_unique,18,ok
+Jhn.11.10#11,Jhn.11.10,11,anchor,G5457,phos (light),φῶς,φῶς,light,light,tag,10,ok
+Jhn.11.15#6,Jhn.11.15,6,anchor,G4100,pisteuo (believe),πιστεύσητε,πιστεύω,to trust (in),ye may believe,tag,9,ok
+Jhn.11.20#16,Jhn.11.20,16,control,G3624,oikos (house),οἴκῳ,οἶκος,house,the house,tail_unique,13,ok
+Jhn.11.25#11,Jhn.11.25,11,anchor,G2222,zoe (life),ζωή,ζωή,life,the life,tag,7,ok
+Jhn.11.25#13,Jhn.11.25,13,anchor,G4100,pisteuo (believe),πιστεύων,πιστεύω,to trust (in),he that believeth,tag,8,ok
+Jhn.11.26#6,Jhn.11.26,6,anchor,G4100,pisteuo (believe),πιστεύων,πιστεύω,to trust (in),believeth,tag,4,ok
+Jhn.11.26#15,Jhn.11.26,15,anchor,G4100,pisteuo (believe),πιστεύεις,πιστεύω,to trust (in),Believest thou,tag,10,ok
+Jhn.11.27#6,Jhn.11.27,6,anchor,G4100,pisteuo (believe),πεπίστευκα,πιστεύω,to trust (in),believe,tag,5,ok
+Jhn.11.27#19,Jhn.11.27,19,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tail_unique,15,ok
+Jhn.11.30#14,Jhn.11.30,14,control,G5117,topos (place),τόπῳ,τόπος,place,that place,tag,10,ok
+Jhn.11.31#10,Jhn.11.31,10,control,G3614,oikia (house),οἰκίᾳ,οἰκία,home,the house,tag,7,ok
+Jhn.11.32#16,Jhn.11.32,16,control,G4228,pous (foot),πόδας,πούς,foot,feet,tag,12,ok
+Jhn.11.33#15,Jhn.11.33,15,anchor,G4151,pneuma (spirit),πνεύματι,πνεῦμα,spirit/breath,in the spirit,tag,12,ok
+Jhn.11.36#7,Jhn.11.36,7,anchor,G5368,"phileo (love, v.)",ἐφίλει,φιλέω,to love,he loved,tag,5,ok
+Jhn.11.37#12,Jhn.11.37,12,control,G3788,ophthalmos (eye),ὀφθαλμοὺς,ὀφθαλμός,eye,the eyes,tag,10,ok
+Jhn.11.40#10,Jhn.11.40,10,anchor,G4100,pisteuo (believe),πιστεύσῃς,πιστεύω,to trust (in),thou wouldest believe,tag,8,ok
+Jhn.11.40#13,Jhn.11.40,13,anchor,G1391,doxa (glory),δόξαν,δόξα,glory,the glory,tag,10,ok
+Jhn.11.41#15,Jhn.11.41,15,control,G3788,ophthalmos (eye),ὀφθαλμοὺς,ὀφθαλμός,eye,his eyes,tag,11,ok
+Jhn.11.42#16,Jhn.11.42,16,anchor,G4100,pisteuo (believe),πιστεύσωσιν,πιστεύω,to trust (in),they may believe,tag,14,ok
+Jhn.11.44#7,Jhn.11.44,7,control,G4228,pous (foot),πόδας,πούς,foot,foot,tag,6,ok
+Jhn.11.44#10,Jhn.11.44,10,control,G5495,cheir (hand),χεῖρας,χείρ,hand,hand,tag,4,ok
+Jhn.11.45#17,Jhn.11.45,17,anchor,G4100,pisteuo (believe),ἐπίστευσαν,πιστεύω,to trust (in),believed,tag,13,ok
+Jhn.11.48#6,Jhn.11.48,6,anchor,G4100,pisteuo (believe),πιστεύσουσιν,πιστεύω,to trust (in),men will believe,tag,6,ok
+Jhn.11.48#18,Jhn.11.48,18,control,G5117,topos (place),τόπον,τόπος,place,place,tag,16,ok
+Jhn.11.54#24,Jhn.11.54,24,anchor,G3306,meno (abide),ἔμεινεν,μένω,to stay,,,,missing
+Jhn.12.3#12,Jhn.12.3,12,control,G4228,pous (foot),πόδας,πούς,foot,the feet,tag,8,ok
+Jhn.12.3#21,Jhn.12.3,21,control,G4228,pous (foot),πόδας,πούς,foot,feet,tag,13,ok
+Jhn.12.3#25,Jhn.12.3,25,control,G3614,oikia (house),οἰκία,οἰκία,home,the house,tag,17,ok
+Jhn.12.11#9,Jhn.12.11,9,anchor,G4100,pisteuo (believe),ἐπίστευον,πιστεύω,to trust (in),believed,tag,7,ok
+Jhn.12.19#14,Jhn.12.19,14,anchor,G2889,kosmos (world),κόσμος,κόσμος,world,the world,tag,10,ok
+Jhn.12.24#18,Jhn.12.24,18,anchor,G3306,meno (abide),μένει,μένω,to stay,abideth,tag,12,ok
+Jhn.12.25#2,Jhn.12.25,2,anchor,G5368,"phileo (love, v.)",φιλῶν,φιλέω,to love,He that loveth,tag,0,ok
+Jhn.12.25#16,Jhn.12.25,16,anchor,G2889,kosmos (world),κόσμῳ,κόσμος,world,world,tag,11,ok
+Jhn.12.25#19,Jhn.12.25,19,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tag,15,ok
+Jhn.12.31#5,Jhn.12.31,5,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,world,tag,4,ok
+Jhn.12.31#11,Jhn.12.31,11,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,world,tag,9,ok
+Jhn.12.34#14,Jhn.12.34,14,anchor,G3306,meno (abide),μένει,μένω,to stay,abideth,tag,9,ok
+Jhn.12.35#10,Jhn.12.35,10,anchor,G5457,phos (light),φῶς,φῶς,light,the light,tag,8,ok
+Jhn.12.35#17,Jhn.12.35,17,anchor,G5457,phos (light),φῶς,φῶς,light,the light,tag,14,ok
+Jhn.12.36#3,Jhn.12.36,3,anchor,G5457,phos (light),φῶς,φῶς,light,light,tag,2,ok
+Jhn.12.36#5,Jhn.12.36,5,anchor,G4100,pisteuo (believe),πιστεύετε,πιστεύω,to trust (in),believe,tag,3,ok
+Jhn.12.36#8,Jhn.12.36,8,anchor,G5457,phos (light),φῶς,φῶς,light,the light,tag,5,ok
+Jhn.12.36#11,Jhn.12.36,11,anchor,G5457,phos (light),φωτὸς,φῶς,light,of light,tag,9,ok
+Jhn.12.37#9,Jhn.12.37,9,anchor,G4100,pisteuo (believe),ἐπίστευον,πιστεύω,to trust (in),yet they believed,tag,7,ok
+Jhn.12.38#3,Jhn.12.38,3,anchor,G3056,logos (word),λόγος,λόγος,word,the saying,tag,1,ok
+Jhn.12.38#12,Jhn.12.38,12,anchor,G4100,pisteuo (believe),ἐπίστευσεν,πιστεύω,to trust (in),hath believed,tag,9,ok
+Jhn.12.39#5,Jhn.12.39,5,anchor,G4100,pisteuo (believe),πιστεύειν,πιστεύω,to trust (in),believe,tag,3,ok
+Jhn.12.40#4,Jhn.12.40,4,control,G3788,ophthalmos (eye),ὀφθαλμοὺς,ὀφθαλμός,eye,eyes,tag,2,ok
+Jhn.12.40#14,Jhn.12.40,14,control,G3788,ophthalmos (eye),ὀφθαλμοῖς,ὀφθαλμός,eye,with their eyes,tag,11,ok
+Jhn.12.41#7,Jhn.12.41,7,anchor,G1391,doxa (glory),δόξαν,δόξα,glory,glory,tag,6,ok
+Jhn.12.42#8,Jhn.12.42,8,anchor,G4100,pisteuo (believe),ἐπίστευσαν,πιστεύω,to trust (in),believed,tag,5,ok
+Jhn.12.43#1,Jhn.12.43,1,anchor,G25,"agapao (love, v.)",ἠγάπησαν,ἀγαπάω,to love,they loved,tag,1,ok
+Jhn.12.43#4,Jhn.12.43,4,anchor,G1391,doxa (glory),δόξαν,δόξα,glory,the praise,tag,2,ok
+Jhn.12.43#10,Jhn.12.43,10,anchor,G1391,doxa (glory),δόξαν,δόξα,glory,the praise,tag,6,ok
+Jhn.12.44#7,Jhn.12.44,7,anchor,G4100,pisteuo (believe),πιστεύων,πιστεύω,to trust (in),He that believeth,tag,5,ok
+Jhn.12.44#11,Jhn.12.44,11,anchor,G4100,pisteuo (believe),πιστεύει,πιστεύω,to trust (in),believeth,tag,8,ok
+Jhn.12.46#2,Jhn.12.46,2,anchor,G5457,phos (light),φῶς,φῶς,light,a light,tag,2,ok
+Jhn.12.46#5,Jhn.12.46,5,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tag,4,ok
+Jhn.12.46#10,Jhn.12.46,10,anchor,G4100,pisteuo (believe),πιστεύων,πιστεύω,to trust (in),believeth,tag,7,ok
+Jhn.12.46#17,Jhn.12.46,17,anchor,G3306,meno (abide),μείνῃ,μένω,to stay,should,tag,10,count_mismatch
+Jhn.12.47#21,Jhn.12.47,21,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tag,18,ok
+Jhn.12.47#26,Jhn.12.47,26,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tail_unique,22,ok
+Jhn.12.48#15,Jhn.12.48,15,anchor,G3056,logos (word),λόγος,λόγος,word,the word,tag,10,ok
+Jhn.12.50#7,Jhn.12.50,7,anchor,G2222,zoe (life),ζωὴ,ζωή,life,life,tag,6,ok
+Jhn.13.1#19,Jhn.13.1,19,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,world,tag,14,ok
+Jhn.13.1#24,Jhn.13.1,24,anchor,G25,"agapao (love, v.)",ἀγαπήσας,ἀγαπάω,to love,having loved,tag,17,ok
+Jhn.13.1#30,Jhn.13.1,30,anchor,G2889,kosmos (world),κόσμῳ,κόσμος,world,the world,tag,21,ok
+Jhn.13.1#33,Jhn.13.1,33,anchor,G25,"agapao (love, v.)",ἠγάπησεν,ἀγαπάω,to love,he loved,tag,22,ok
+Jhn.13.3#12,Jhn.13.3,12,control,G5495,cheir (hand),χεῖρας,χείρ,hand,hands,tag,8,ok
+Jhn.13.5#11,Jhn.13.5,11,control,G4228,pous (foot),πόδας,πούς,foot,feet,tag,9,ok
+Jhn.13.6#15,Jhn.13.6,15,control,G4228,pous (foot),πόδας,πούς,foot,feet,tail_unique,14,ok
+Jhn.13.8#9,Jhn.13.8,9,control,G4228,pous (foot),πόδας,πούς,foot,feet,tag,7,ok
+Jhn.13.9#8,Jhn.13.9,8,control,G4228,pous (foot),πόδας,πούς,foot,feet,tag,7,ok
+Jhn.13.9#14,Jhn.13.9,14,control,G5495,cheir (hand),χεῖρας,χείρ,hand,my hands,tag,11,ok
+Jhn.13.10#13,Jhn.13.10,13,control,G4228,pous (foot),πόδας,πούς,foot,his feet,tag,8,ok
+Jhn.13.12#5,Jhn.13.12,5,control,G4228,pous (foot),πόδας,πούς,foot,feet,tag,4,ok
+Jhn.13.14#7,Jhn.13.14,7,control,G4228,pous (foot),πόδας,πούς,foot,feet,tag,8,ok
+Jhn.13.14#19,Jhn.13.14,19,control,G4228,pous (foot),πόδας,πούς,foot,feet,tail_unique,14,ok
+Jhn.13.19#9,Jhn.13.19,9,anchor,G4100,pisteuo (believe),πιστεύσητε,πιστεύω,to trust (in),ye may believe,tag,8,ok
+Jhn.13.21#7,Jhn.13.21,7,anchor,G4151,pneuma (spirit),πνεύματι,πνεῦμα,spirit/breath,in spirit,tag,5,ok
+Jhn.13.23#15,Jhn.13.23,15,anchor,G25,"agapao (love, v.)",ἠγάπα,ἀγαπάω,to love,loved,tail_unique,11,ok
+Jhn.13.34#6,Jhn.13.34,6,anchor,G25,"agapao (love, v.)",ἀγαπᾶτε,ἀγαπάω,to love,ye love,tag,5,ok
+Jhn.13.34#9,Jhn.13.34,9,anchor,G25,"agapao (love, v.)",ἠγάπησα,ἀγαπάω,to love,I have loved,tag,8,ok
+Jhn.13.34#14,Jhn.13.34,14,anchor,G25,"agapao (love, v.)",ἀγαπᾶτε,ἀγαπάω,to love,love,tag,13,ok
+Jhn.13.35#10,Jhn.13.35,10,anchor,G26,"agape (love, n.)",ἀγάπην,ἀγάπη,love,love,tag,11,ok
+Jhn.14.1#6,Jhn.14.1,6,anchor,G4100,pisteuo (believe),πιστεύετε,πιστεύω,to trust (in),ye believe,tag,5,ok
+Jhn.14.1#13,Jhn.14.1,13,anchor,G4100,pisteuo (believe),πιστεύετε,πιστεύω,to trust (in),believe,tag,8,ok
+Jhn.14.2#3,Jhn.14.2,3,control,G3614,oikia (house),οἰκίᾳ,οἰκία,home,house,tag,3,ok
+Jhn.14.2#19,Jhn.14.2,19,control,G5117,topos (place),τόπον,τόπος,place,a place,tag,12,ok
+Jhn.14.3#6,Jhn.14.3,6,control,G5117,topos (place),τόπον,τόπος,place,a place,tag,5,ok
+Jhn.14.6#11,Jhn.14.6,11,anchor,G225,aletheia (truth),ἀλήθεια,ἀλήθεια,truth,the truth,tag,6,ok
+Jhn.14.6#14,Jhn.14.6,14,anchor,G2222,zoe (life),ζωή,ζωή,life,the life,tag,8,ok
+Jhn.14.10#2,Jhn.14.10,2,anchor,G4100,pisteuo (believe),πιστεύεις,πιστεύω,to trust (in),Believest thou,tag,0,ok
+Jhn.14.10#30,Jhn.14.10,30,anchor,G3306,meno (abide),μένων,μένω,to stay,that dwelleth,tag,22,ok
+Jhn.14.11#1,Jhn.14.11,1,anchor,G4100,pisteuo (believe),πιστεύετέ,πιστεύω,to trust (in),Believe,tag,0,ok
+Jhn.14.11#20,Jhn.14.11,20,anchor,G4100,pisteuo (believe),πιστεύετε,πιστεύω,to trust (in),believe,tag,11,ok
+Jhn.14.12#6,Jhn.14.12,6,anchor,G4100,pisteuo (believe),πιστεύων,πιστεύω,to trust (in),He that believeth,tag,4,ok
+Jhn.14.15#2,Jhn.14.15,2,anchor,G25,"agapao (love, v.)",ἀγαπᾶτέ,ἀγαπάω,to love,ye love,tag,1,ok
+Jhn.14.17#2,Jhn.14.17,2,anchor,G4151,pneuma (spirit),πνεῦμα,πνεῦμα,spirit/breath,Even the Spirit,tag,0,ok
+Jhn.14.17#4,Jhn.14.17,4,anchor,G225,aletheia (truth),ἀληθείας,ἀλήθεια,truth,of truth,tag,1,ok
+Jhn.14.17#7,Jhn.14.17,7,anchor,G2889,kosmos (world),κόσμος,κόσμος,world,the world,tag,3,ok
+Jhn.14.17#25,Jhn.14.17,25,anchor,G3306,meno (abide),μένει,μένω,to stay,he dwelleth,tag,18,ok
+Jhn.14.19#5,Jhn.14.19,5,anchor,G2889,kosmos (world),κόσμος,κόσμος,world,the world,tag,3,ok
+Jhn.14.21#12,Jhn.14.21,12,anchor,G25,"agapao (love, v.)",ἀγαπῶν,ἀγαπάω,to love,that loveth,tag,8,ok
+Jhn.14.21#16,Jhn.14.21,16,anchor,G25,"agapao (love, v.)",ἀγαπῶν,ἀγαπάω,to love,he that loveth,tag,11,ok
+Jhn.14.21#18,Jhn.14.21,18,anchor,G25,"agapao (love, v.)",ἀγαπηθήσεται,ἀγαπάω,to love,shall be loved,tag,13,ok
+Jhn.14.21#24,Jhn.14.21,24,anchor,G25,"agapao (love, v.)",ἀγαπήσω,ἀγαπάω,to love,will love,tag,19,ok
+Jhn.14.22#19,Jhn.14.22,19,anchor,G2889,kosmos (world),κόσμῳ,κόσμος,world,unto the world,tail_unique,15,ok
+Jhn.14.23#9,Jhn.14.23,9,anchor,G25,"agapao (love, v.)",ἀγαπᾷ,ἀγαπάω,to love,love,tag,7,ok
+Jhn.14.23#12,Jhn.14.23,12,anchor,G3056,logos (word),λόγον,λόγος,word,words,tag,11,ok
+Jhn.14.23#19,Jhn.14.23,19,anchor,G25,"agapao (love, v.)",ἀγαπήσει,ἀγαπάω,to love,will love,tag,15,ok
+Jhn.14.24#3,Jhn.14.24,3,anchor,G25,"agapao (love, v.)",ἀγαπῶν,ἀγαπάω,to love,He that loveth,tag,0,ok
+Jhn.14.24#6,Jhn.14.24,6,anchor,G3056,logos (word),λόγους,λόγος,word,sayings,tag,6,ok
+Jhn.14.24#12,Jhn.14.24,12,anchor,G3056,logos (word),λόγος,λόγος,word,the word,tag,8,ok
+Jhn.14.25#6,Jhn.14.25,6,anchor,G3306,meno (abide),μένων,μένω,to stay,being yet present,tag,3,ok
+Jhn.14.26#5,Jhn.14.26,5,anchor,G4151,pneuma (spirit),πνεῦμα,πνεῦμα,spirit/breath,Ghost,tag,3,ok
+Jhn.14.27#12,Jhn.14.27,12,anchor,G2889,kosmos (world),κόσμος,κόσμος,world,the world,tag,9,ok
+Jhn.14.28#12,Jhn.14.28,12,anchor,G25,"agapao (love, v.)",ἠγαπᾶτέ,ἀγαπάω,to love,ye loved,tag,11,ok
+Jhn.14.29#10,Jhn.14.29,10,anchor,G4100,pisteuo (believe),πιστεύσητε,πιστεύω,to trust (in),ye might believe,tail_unique,9,ok
+Jhn.14.30#10,Jhn.14.30,10,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,world,tag,10,ok
+Jhn.14.31#5,Jhn.14.31,5,anchor,G2889,kosmos (world),κόσμος,κόσμος,world,the world,tag,2,ok
+Jhn.14.31#7,Jhn.14.31,7,anchor,G25,"agapao (love, v.)",ἀγαπῶ,ἀγαπάω,to love,I love,tag,5,ok
+Jhn.15.3#7,Jhn.15.3,7,anchor,G3056,logos (word),λόγον,λόγος,word,the word,tag,5,ok
+Jhn.15.4#1,Jhn.15.4,1,anchor,G3306,meno (abide),μείνατε,μένω,to stay,Abide,tag,0,ok
+Jhn.15.4#18,Jhn.15.4,18,anchor,G3306,meno (abide),μένῃ,μένω,to stay,it abide,tag,14,ok
+Jhn.15.4#29,Jhn.15.4,29,anchor,G3306,meno (abide),μένητε,μένω,to stay,ye abide,tag,20,ok
+Jhn.15.5#9,Jhn.15.5,9,anchor,G3306,meno (abide),μένων,μένω,to stay,He that abideth,tag,5,ok
+Jhn.15.6#4,Jhn.15.6,4,anchor,G3306,meno (abide),μένῃ,μένω,to stay,abide,tag,2,ok
+Jhn.15.7#2,Jhn.15.7,2,anchor,G3306,meno (abide),μείνητε,μένω,to stay,ye abide,tag,1,ok
+Jhn.15.7#11,Jhn.15.7,11,anchor,G3306,meno (abide),μείνῃ,μένω,to stay,abide,tag,7,ok
+Jhn.15.9#2,Jhn.15.9,2,anchor,G25,"agapao (love, v.)",ἠγάπησέν,ἀγαπάω,to love,hath loved,tag,2,count_mismatch
+Jhn.15.9#8,Jhn.15.9,8,anchor,G25,"agapao (love, v.)",ἠγάπησα,ἀγαπάω,to love,have,tag,5,count_mismatch
+Jhn.15.9#9,Jhn.15.9,9,anchor,G3306,meno (abide),μείνατε,μένω,to stay,continue ye,tag,9,ok
+Jhn.15.9#12,Jhn.15.9,12,anchor,G26,"agape (love, n.)",ἀγάπῃ,ἀγάπη,love,love,tail_unique,12,ok
+Jhn.15.10#6,Jhn.15.10,6,anchor,G3306,meno (abide),μενεῖτε,μένω,to stay,ye shall abide,tag,4,ok
+Jhn.15.10#9,Jhn.15.10,9,anchor,G26,"agape (love, n.)",ἀγάπῃ,ἀγάπη,love,love,tag,7,ok
+Jhn.15.10#20,Jhn.15.10,20,anchor,G3306,meno (abide),μένω,μένω,to stay,abide,tag,15,ok
+Jhn.15.10#24,Jhn.15.10,24,anchor,G26,"agape (love, n.)",ἀγάπῃ,ἀγάπη,love,love,tail_unique,18,ok
+Jhn.15.11#6,Jhn.15.11,6,anchor,G5479,chara (joy),χαρὰ,χαρά,joy,joy,tag,5,ok
+Jhn.15.11#14,Jhn.15.11,14,anchor,G5479,chara (joy),χαρὰ,χαρά,joy,joy,tag,11,ok
+Jhn.15.12#8,Jhn.15.12,8,anchor,G25,"agapao (love, v.)",ἀγαπᾶτε,ἀγαπάω,to love,ye love,tag,5,ok
+Jhn.15.12#11,Jhn.15.12,11,anchor,G25,"agapao (love, v.)",ἠγάπησα,ἀγαπάω,to love,I have loved,tag,8,ok
+Jhn.15.13#3,Jhn.15.13,3,anchor,G26,"agape (love, n.)",ἀγάπην,ἀγάπη,love,love,tag,1,ok
+Jhn.15.16#22,Jhn.15.16,22,anchor,G3306,meno (abide),μένῃ,μένω,to stay,should remain,tag,21,ok
+Jhn.15.17#5,Jhn.15.17,5,anchor,G25,"agapao (love, v.)",ἀγαπᾶτε,ἀγαπάω,to love,ye love,tag,4,ok
+Jhn.15.18#3,Jhn.15.18,3,anchor,G2889,kosmos (world),κόσμος,κόσμος,world,the world,tag,1,ok
+Jhn.15.19#4,Jhn.15.19,4,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,the world,tag,3,ok
+Jhn.15.19#7,Jhn.15.19,7,anchor,G2889,kosmos (world),κόσμος,κόσμος,world,the world,tag,4,ok
+Jhn.15.19#11,Jhn.15.19,11,anchor,G5368,"phileo (love, v.)",ἐφίλει,φιλέω,to love,love,tag,6,ok
+Jhn.15.19#16,Jhn.15.19,16,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,the world,tag,13,ok
+Jhn.15.19#25,Jhn.15.19,25,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,the world,tag,19,ok
+Jhn.15.19#31,Jhn.15.19,31,anchor,G2889,kosmos (world),κόσμος,κόσμος,world,the world,tag,21,ok
+Jhn.15.20#3,Jhn.15.20,3,anchor,G3056,logos (word),λόγου,λόγος,word,the word,tag,1,ok
+Jhn.15.20#23,Jhn.15.20,23,anchor,G3056,logos (word),λόγον,λόγος,word,saying,tag,22,ok
+Jhn.15.22#7,Jhn.15.22,7,anchor,G266,hamartia (sin),ἁμαρτίαν,ἁμαρτία,sin,sin,tag,10,ok
+Jhn.15.22#17,Jhn.15.22,17,anchor,G266,hamartia (sin),ἁμαρτίας,ἁμαρτία,sin,sin,tail_unique,18,ok
+Jhn.15.24#12,Jhn.15.24,12,anchor,G266,hamartia (sin),ἁμαρτίαν,ἁμαρτία,sin,sin,tag,14,ok
+Jhn.15.25#5,Jhn.15.25,5,anchor,G3056,logos (word),λόγος,λόγος,word,the word,tag,2,ok
+Jhn.15.26#14,Jhn.15.26,14,anchor,G4151,pneuma (spirit),πνεῦμα,πνεῦμα,spirit/breath,even the Spirit,tag,10,ok
+Jhn.15.26#16,Jhn.15.26,16,anchor,G225,aletheia (truth),ἀληθείας,ἀλήθεια,truth,of truth,tag,11,ok
+Jhn.16.7#4,Jhn.16.7,4,anchor,G225,aletheia (truth),ἀλήθειαν,ἀλήθεια,truth,the truth,tag,4,ok
+Jhn.16.8#6,Jhn.16.8,6,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tag,4,ok
+Jhn.16.8#8,Jhn.16.8,8,anchor,G266,hamartia (sin),ἁμαρτίας,ἁμαρτία,sin,sin,tag,6,ok
+Jhn.16.9#2,Jhn.16.9,2,anchor,G266,hamartia (sin),ἁμαρτίας,ἁμαρτία,sin,sin,tag,1,ok
+Jhn.16.9#6,Jhn.16.9,6,anchor,G4100,pisteuo (believe),πιστεύουσιν,πιστεύω,to trust (in),they believe,tag,3,ok
+Jhn.16.11#8,Jhn.16.11,8,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,world,tag,5,ok
+Jhn.16.13#6,Jhn.16.13,6,anchor,G4151,pneuma (spirit),πνεῦμα,πνεῦμα,spirit/breath,the Spirit,tag,3,ok
+Jhn.16.13#8,Jhn.16.13,8,anchor,G225,aletheia (truth),ἀληθείας,ἀλήθεια,truth,of truth,tag,4,ok
+Jhn.16.13#13,Jhn.16.13,13,anchor,G225,aletheia (truth),ἀληθείᾳ,ἀλήθεια,truth,truth,tag,10,ok
+Jhn.16.20#12,Jhn.16.20,12,anchor,G2889,kosmos (world),κόσμος,κόσμος,world,the world,tag,10,ok
+Jhn.16.20#22,Jhn.16.20,22,anchor,G5479,chara (joy),χαρὰν,χαρά,joy,joy,tail_unique,20,ok
+Jhn.16.21#23,Jhn.16.21,23,anchor,G5479,chara (joy),χαράν,χαρά,joy,joy,tag,17,ok
+Jhn.16.21#29,Jhn.16.21,29,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tail_unique,22,ok
+Jhn.16.22#19,Jhn.16.22,19,anchor,G5479,chara (joy),χαρὰν,χαρά,joy,joy,tag,16,ok
+Jhn.16.24#15,Jhn.16.24,15,anchor,G5479,chara (joy),χαρὰ,χαρά,joy,joy,tag,11,ok
+Jhn.16.27#5,Jhn.16.27,5,anchor,G5368,"phileo (love, v.)",φιλεῖ,φιλέω,to love,loveth,tag,3,ok
+Jhn.16.27#10,Jhn.16.27,10,anchor,G5368,"phileo (love, v.)",πεφιλήκατε,φιλέω,to love,have loved,tag,7,ok
+Jhn.16.27#12,Jhn.16.27,12,anchor,G4100,pisteuo (believe),πεπιστεύκατε,πιστεύω,to trust (in),have believed,tag,10,ok
+Jhn.16.28#9,Jhn.16.28,9,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tag,6,ok
+Jhn.16.28#13,Jhn.16.28,13,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tag,9,ok
+Jhn.16.30#16,Jhn.16.30,16,anchor,G4100,pisteuo (believe),πιστεύομεν,πιστεύω,to trust (in),we believe,tag,14,ok
+Jhn.16.31#6,Jhn.16.31,6,anchor,G4100,pisteuo (believe),πιστεύετε,πιστεύω,to trust (in),Do ye,tag,3,ok
+Jhn.16.33#11,Jhn.16.33,11,anchor,G2889,kosmos (world),κόσμῳ,κόσμος,world,the world,tag,9,ok
+Jhn.16.33#19,Jhn.16.33,19,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tail_unique,16,ok
+Jhn.17.1#8,Jhn.17.1,8,control,G3788,ophthalmos (eye),ὀφθαλμοὺς,ὀφθαλμός,eye,eyes,tag,6,ok
+Jhn.17.2#6,Jhn.17.2,6,anchor,G4561,sarx (flesh),σαρκός,σάρξ,flesh,flesh,tag,5,ok
+Jhn.17.2#14,Jhn.17.2,14,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tag,9,ok
+Jhn.17.3#6,Jhn.17.3,6,anchor,G2222,zoe (life),ζωὴ,ζωή,life,life,tag,3,ok
+Jhn.17.5#10,Jhn.17.5,10,anchor,G1391,doxa (glory),δόξῃ,δόξα,glory,with the glory,tag,8,ok
+Jhn.17.5#16,Jhn.17.5,16,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tag,14,ok
+Jhn.17.6#12,Jhn.17.6,12,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,the world,tag,8,ok
+Jhn.17.6#20,Jhn.17.6,20,anchor,G3056,logos (word),λόγον,λόγος,word,word,tail_unique,18,ok
+Jhn.17.8#20,Jhn.17.8,20,anchor,G4100,pisteuo (believe),ἐπίστευσαν,πιστεύω,to trust (in),they have believed,tag,18,ok
+Jhn.17.9#8,Jhn.17.9,8,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,the world,tag,7,ok
+Jhn.17.11#6,Jhn.17.11,6,anchor,G2889,kosmos (world),κόσμῳ,κόσμος,world,the world,tag,5,ok
+Jhn.17.11#11,Jhn.17.11,11,anchor,G2889,kosmos (world),κόσμῳ,κόσμος,world,the world,tag,10,ok
+Jhn.17.12#7,Jhn.17.12,7,anchor,G2889,kosmos (world),κόσμῳ,κόσμος,world,the world,tag,5,ok
+Jhn.17.13#11,Jhn.17.13,11,anchor,G2889,kosmos (world),κόσμῳ,κόσμος,world,the world,tag,9,ok
+Jhn.17.13#15,Jhn.17.13,15,anchor,G5479,chara (joy),χαρὰν,χαρά,joy,joy,tag,13,ok
+Jhn.17.14#5,Jhn.17.14,5,anchor,G3056,logos (word),λόγον,λόγος,word,word,tag,4,ok
+Jhn.17.14#9,Jhn.17.14,9,anchor,G2889,kosmos (world),κόσμος,κόσμος,world,the world,tag,6,ok
+Jhn.17.14#17,Jhn.17.14,17,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,the world,tag,13,ok
+Jhn.17.14#24,Jhn.17.14,24,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,the world,tail_unique,19,ok
+Jhn.17.15#8,Jhn.17.15,8,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,the world,tag,6,ok
+Jhn.17.16#3,Jhn.17.16,3,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,the world,tag,3,ok
+Jhn.17.16#12,Jhn.17.16,12,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,the world,tail_unique,9,ok
+Jhn.17.17#5,Jhn.17.17,5,anchor,G225,aletheia (truth),ἀληθείᾳ,ἀλήθεια,truth,truth,tag,4,ok
+Jhn.17.17#8,Jhn.17.17,8,anchor,G3056,logos (word),λόγος,λόγος,word,word,tag,6,ok
+Jhn.17.17#11,Jhn.17.17,11,anchor,G225,aletheia (truth),ἀλήθειά,ἀλήθεια,truth,truth,tail_unique,8,ok
+Jhn.17.18#6,Jhn.17.18,6,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tag,4,ok
+Jhn.17.18#12,Jhn.17.18,12,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tail_unique,11,ok
+Jhn.17.19#13,Jhn.17.19,13,anchor,G225,aletheia (truth),ἀληθείᾳ,ἀλήθεια,truth,the truth,tail_unique,13,ok
+Jhn.17.20#11,Jhn.17.20,11,anchor,G4100,pisteuo (believe),πιστευόντων,πιστεύω,to trust (in),which shall believe,tag,8,ok
+Jhn.17.20#14,Jhn.17.20,14,anchor,G3056,logos (word),λόγου,λόγος,word,word,tail_last,13,ok
+Jhn.17.21#22,Jhn.17.21,22,anchor,G2889,kosmos (world),κόσμος,κόσμος,world,the world,tag,20,ok
+Jhn.17.21#23,Jhn.17.21,23,anchor,G4100,pisteuo (believe),πιστεύῃ,πιστεύω,to trust (in),may believe,tag,21,ok
+Jhn.17.22#3,Jhn.17.22,3,anchor,G1391,doxa (glory),δόξαν,δόξα,glory,the glory,tag,1,ok
+Jhn.17.23#17,Jhn.17.23,17,anchor,G2889,kosmos (world),κόσμος,κόσμος,world,the world,tag,14,ok
+Jhn.17.23#23,Jhn.17.23,23,anchor,G25,"agapao (love, v.)",ἠγάπησας,ἀγαπάω,to love,hast loved,tag,21,ok
+Jhn.17.23#27,Jhn.17.23,27,anchor,G25,"agapao (love, v.)",ἠγάπησας,ἀγαπάω,to love,thou hast loved,tag,24,ok
+Jhn.17.24#17,Jhn.17.24,17,anchor,G1391,doxa (glory),δόξαν,δόξα,glory,glory,tag,16,ok
+Jhn.17.24#24,Jhn.17.24,24,anchor,G25,"agapao (love, v.)",ἠγάπησάς,ἀγαπάω,to love,thou lovedst,tag,21,ok
+Jhn.17.24#28,Jhn.17.24,28,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,of the world,tail_unique,25,ok
+Jhn.17.25#5,Jhn.17.25,5,anchor,G2889,kosmos (world),κόσμος,κόσμος,world,the world,tag,3,ok
+Jhn.17.26#11,Jhn.17.26,11,anchor,G26,"agape (love, n.)",ἀγάπη,ἀγάπη,love,the love,tag,8,ok
+Jhn.17.26#13,Jhn.17.26,13,anchor,G25,"agapao (love, v.)",ἠγάπησάς,ἀγαπάω,to love,thou hast loved,tag,10,ok
+Jhn.18.2#9,Jhn.18.2,9,control,G5117,topos (place),τόπον,τόπος,place,the place,tag,7,ok
+Jhn.18.9#4,Jhn.18.9,4,anchor,G3056,logos (word),λόγος,λόγος,word,the saying,tag,1,ok
+Jhn.18.20#9,Jhn.18.20,9,anchor,G2889,kosmos (world),κόσμῳ,κόσμος,world,to the world,tag,6,ok
+Jhn.18.32#3,Jhn.18.32,3,anchor,G3056,logos (word),λόγος,λόγος,word,the saying,tag,1,ok
+Jhn.18.36#12,Jhn.18.36,12,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,world,tag,8,ok
+Jhn.18.36#17,Jhn.18.36,17,anchor,G2889,kosmos (world),κόσμου,κόσμος,world,world,tag,15,ok
+Jhn.18.37#29,Jhn.18.37,29,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tag,26,ok
+Jhn.18.37#33,Jhn.18.37,33,anchor,G225,aletheia (truth),ἀληθείᾳ,ἀλήθεια,truth,unto the truth,tag,29,ok
+Jhn.18.37#39,Jhn.18.37,39,anchor,G225,aletheia (truth),ἀληθείας,ἀλήθεια,truth,the truth,tag,33,ok
+Jhn.18.38#7,Jhn.18.38,7,anchor,G225,aletheia (truth),ἀλήθεια,ἀλήθεια,truth,truth,tag,5,ok
+Jhn.19.8#8,Jhn.19.8,8,anchor,G3056,logos (word),λόγον,λόγος,word,saying,tag,5,ok
+Jhn.19.11#23,Jhn.19.11,23,anchor,G266,hamartia (sin),ἁμαρτίαν,ἁμαρτία,sin,sin,tail_last,18,ok
+Jhn.19.13#6,Jhn.19.13,6,anchor,G3056,logos (word),λόγων,λόγος,word,saying,tag,4,ok
+Jhn.19.13#18,Jhn.19.13,18,control,G5117,topos (place),τόπον,τόπος,place,a place,tag,13,ok
+Jhn.19.17#11,Jhn.19.17,11,control,G5117,topos (place),τόπον,τόπος,place,a place,tag,6,ok
+Jhn.19.20#13,Jhn.19.20,13,control,G5117,topos (place),τόπος,τόπος,place,the place,tag,7,ok
+Jhn.19.26#11,Jhn.19.26,11,anchor,G25,"agapao (love, v.)",ἠγάπα,ἀγαπάω,to love,he loved,tag,8,ok
+Jhn.19.30#16,Jhn.19.30,16,anchor,G4151,pneuma (spirit),πνεῦμα,πνεῦμα,spirit/breath,the ghost,tail_unique,11,ok
+Jhn.19.31#9,Jhn.19.31,9,anchor,G3306,meno (abide),μείνῃ,μένω,to stay,should,tag,7,count_mismatch
+Jhn.19.35#20,Jhn.19.35,20,anchor,G4100,pisteuo (believe),πιστεύσητε,πιστεύω,to trust (in),might believe,tail_last,15,ok
+Jhn.19.41#5,Jhn.19.41,5,control,G5117,topos (place),τόπῳ,τόπος,place,the place,tag,2,ok
+Jhn.20.2#14,Jhn.20.2,14,anchor,G5368,"phileo (love, v.)",ἐφίλει,φιλέω,to love,loved,tag,13,ok
+Jhn.20.7#20,Jhn.20.7,20,control,G5117,topos (place),τόπον,τόπος,place,a place,tag,14,ok
+Jhn.20.8#17,Jhn.20.8,17,anchor,G4100,pisteuo (believe),ἐπίστευσεν,πιστεύω,to trust (in),believed,tail_unique,13,ok
+Jhn.20.12#16,Jhn.20.12,16,control,G4228,pous (foot),ποσίν,πούς,foot,the feet,tag,13,ok
+Jhn.20.20#7,Jhn.20.20,7,control,G5495,cheir (hand),χεῖρας,χείρ,hand,his hands,tag,6,ok
+Jhn.20.22#9,Jhn.20.22,9,anchor,G4151,pneuma (spirit),πνεῦμα,πνεῦμα,spirit/breath,Ghost,tail_unique,9,ok
+Jhn.20.23#5,Jhn.20.23,5,anchor,G266,hamartia (sin),ἁμαρτίας,ἁμαρτία,sin,sins,tag,2,ok
+Jhn.20.25#19,Jhn.20.25,19,control,G5495,cheir (hand),χερσὶν,χείρ,hand,hands,tag,14,ok
+Jhn.20.25#39,Jhn.20.25,39,control,G5495,cheir (hand),χεῖρα,χείρ,hand,hand,tag,27,ok
+Jhn.20.25#46,Jhn.20.25,46,anchor,G4100,pisteuo (believe),πιστεύσω,πιστεύω,to trust (in),I will,tag,31,ok
+Jhn.20.27#13,Jhn.20.27,13,control,G5495,cheir (hand),χεῖράς,χείρ,hand,hands,tag,10,ok
+Jhn.20.27#18,Jhn.20.27,18,control,G5495,cheir (hand),χεῖρά,χείρ,hand,hand,tag,14,ok
+Jhn.20.29#9,Jhn.20.29,9,anchor,G4100,pisteuo (believe),πεπίστευκας,πιστεύω,to trust (in),thou hast believed,tag,7,ok
+Jhn.20.29#15,Jhn.20.29,15,anchor,G4100,pisteuo (believe),πιστεύσαντες,πιστεύω,to trust (in),yet have believed,tail_unique,12,ok
+Jhn.20.31#5,Jhn.20.31,5,anchor,G4100,pisteuo (believe),πιστεύσητε,πιστεύω,to trust (in),ye might believe,tag,4,ok
+Jhn.20.31#18,Jhn.20.31,18,anchor,G4100,pisteuo (believe),πιστεύοντες,πιστεύω,to trust (in),believing,tag,13,ok
+Jhn.20.31#19,Jhn.20.31,19,anchor,G2222,zoe (life),ζωὴν,ζωή,life,life,tag,15,ok
+Jhn.21.3#19,Jhn.21.3,19,control,G4143,ploion (boat),πλοῖον,πλοῖον,boat,a ship,tag,17,ok
+Jhn.21.6#11,Jhn.21.6,11,control,G4143,ploion (boat),πλοίου,πλοῖον,boat,of the ship,tag,8,ok
+Jhn.21.7#7,Jhn.21.7,7,anchor,G25,"agapao (love, v.)",ἠγάπα,ἀγαπάω,to love,loved,tag,5,ok
+Jhn.21.15#12,Jhn.21.15,12,anchor,G25,"agapao (love, v.)",ἀγαπᾷς,ἀγαπάω,to love,lovest thou,tag,9,ok
+Jhn.21.15#23,Jhn.21.15,23,anchor,G5368,"phileo (love, v.)",φιλῶ,φιλέω,to love,I love,tag,20,ok
+Jhn.21.16#7,Jhn.21.16,7,anchor,G25,"agapao (love, v.)",ἀγαπᾷς,ἀγαπάω,to love,lovest thou,tag,6,ok
+Jhn.21.16#16,Jhn.21.16,16,anchor,G5368,"phileo (love, v.)",φιλῶ,φιλέω,to love,I love,tag,15,ok
+Jhn.21.17#7,Jhn.21.17,7,anchor,G5368,"phileo (love, v.)",φιλεῖς,φιλέω,to love,lovest,tag,5,ok
+Jhn.21.17#17,Jhn.21.17,17,anchor,G5368,"phileo (love, v.)",φιλεῖς,φιλέω,to love,time Lovest,tag,13,ok
+Jhn.21.17#29,Jhn.21.17,29,anchor,G5368,"phileo (love, v.)",φιλῶ,φιλέω,to love,I love,tag,25,ok
+Jhn.21.18#19,Jhn.21.18,19,control,G5495,cheir (hand),χεῖράς,χείρ,hand,hands,tag,18,ok
+Jhn.21.20#9,Jhn.21.20,9,anchor,G25,"agapao (love, v.)",ἠγάπα,ἀγαπάω,to love,loved,tag,7,ok
+Jhn.21.22#8,Jhn.21.22,8,anchor,G3306,meno (abide),μένειν,μένω,to stay,tarry,tag,6,ok
+Jhn.21.23#5,Jhn.21.23,5,anchor,G3056,logos (word),λόγος,λόγος,word,saying,tag,3,ok
+Jhn.21.23#29,Jhn.21.23,29,anchor,G3306,meno (abide),μένειν,μένω,to stay,tarry,tag,25,ok
+Jhn.21.25#19,Jhn.21.25,19,anchor,G2889,kosmos (world),κόσμον,κόσμος,world,the world,tag,15,ok
