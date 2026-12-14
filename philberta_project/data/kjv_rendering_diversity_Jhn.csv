@@ -1,0 +1,23 @@
+group,strongs,label,n,n_unresolved,n_distinct,norm_entropy,top,renderings
+anchor,G3306,meno (abide),41,2,7,0.3773504053552339,abide,abide:23; remain:5; dwell:5; continue:3; tarry:3; endure:1; present:1
+anchor,G4151,pneuma (spirit),24,0,3,0.21238641095059288,spirit,spirit:18; ghost:5; wind:1
+anchor,G1391,doxa (glory),19,0,3,0.3089579090496328,glory,glory:12; honour:4; praise:3
+anchor,G3056,logos (word),40,0,2,0.1848405775283226,word,word:23; saying:17
+anchor,G4100,pisteuo (believe),97,9,2,0.012551158597749187,believe,believe:96; commit:1
+anchor,G5479,chara (joy),9,0,2,0.15876032857139008,joy,joy:8; great:1
+anchor,G25,"agapao (love, v.)",37,2,1,0.0,love,love:37
+anchor,G26,"agape (love, n.)",7,0,1,0.0,love,love:7
+anchor,G5368,"phileo (love, v.)",13,0,1,0.0,love,love:13
+anchor,G2222,zoe (life),36,0,1,0.0,life,life:36
+anchor,G5457,phos (light),23,0,1,0.0,light,light:23
+anchor,G225,aletheia (truth),25,0,1,0.0,truth,truth:25
+anchor,G2889,kosmos (world),79,0,1,0.0,world,world:79
+anchor,G266,hamartia (sin),17,0,1,0.0,sin,sin:17
+anchor,G4561,sarx (flesh),13,0,1,0.0,flesh,flesh:13
+control,G4143,ploion (boat),7,0,1,0.0,ship,ship:7
+control,G3614,oikia (house),5,0,1,0.0,house,house:5
+control,G3624,oikos (house),5,0,1,0.0,house,house:5
+control,G5495,cheir (hand),15,0,1,0.0,hand,hand:15
+control,G4228,pous (foot),14,0,1,0.0,foot,foot:14
+control,G3788,ophthalmos (eye),18,0,1,0.0,eye,eye:18
+control,G5117,topos (place),16,0,1,0.0,place,place:16

@@ -1,0 +1,23 @@
+group,strongs,label,cos_G_KJV,cos_KJV_DRC,cos_G_Lat,n,n_distinct,norm_entropy
+anchor,G1391,doxa (glory),0.825,0.966,0.828,19,3,0.3089579090496328
+anchor,G2222,zoe (life),0.84,0.983,0.845,36,1,0.0
+anchor,G225,aletheia (truth),0.845,0.984,0.847,25,1,0.0
+anchor,G25,"agapao (love, v.)",0.818,0.99,0.857,37,1,0.0
+anchor,G26,"agape (love, n.)",0.851,0.994,0.828,7,1,0.0
+anchor,G266,hamartia (sin),0.83,0.978,0.833,17,1,0.0
+anchor,G2889,kosmos (world),0.838,0.992,0.841,79,1,0.0
+anchor,G3056,logos (word),0.809,0.954,0.828,40,2,0.1848405775283226
+anchor,G3306,meno (abide),0.814,0.968,0.851,41,7,0.3773504053552339
+anchor,G4100,pisteuo (believe),0.848,0.977,0.856,97,2,0.012551158597749187
+anchor,G4151,pneuma (spirit),0.805,0.98,0.821,24,3,0.21238641095059288
+anchor,G4561,sarx (flesh),0.839,0.995,0.83,13,1,0.0
+anchor,G5368,"phileo (love, v.)",0.824,0.989,0.831,13,1,0.0
+anchor,G5457,phos (light),0.872,0.98,0.826,23,1,0.0
+anchor,G5479,chara (joy),0.802,0.99,0.815,9,2,0.15876032857139008
+control,G3614,oikia (house),0.781,0.995,0.821,5,1,0.0
+control,G3624,oikos (house),0.793,0.959,0.817,5,1,0.0
+control,G3788,ophthalmos (eye),0.811,0.985,0.855,18,1,0.0
+control,G4143,ploion (boat),0.791,0.989,0.844,7,1,0.0
+control,G4228,pous (foot),0.806,0.984,0.853,14,1,0.0
+control,G5117,topos (place),0.787,0.98,0.811,16,1,0.0
+control,G5495,cheir (hand),0.758,0.977,0.797,15,1,0.0
