@@ -61,6 +61,33 @@ class Embedder:
             self.cache[key] = vecs
         return vecs
 
+    @torch.no_grad()
+    def precompute(self, items, batch_size=256, bf16=False):
+        """Fill the cache for many sentences at once. items: list of (key, words).
+        Sorting by length keeps padding low; results match words() up to float rounding."""
+        todo = [(k, w) for k, w in items if w and k not in self.cache]
+        todo.sort(key=lambda kw: len(kw[1]))
+        use_bf16 = bf16 and self.device == "cuda"
+        for start in range(0, len(todo), batch_size):
+            chunk = todo[start:start + batch_size]
+            enc = self.tok([w for _, w in chunk], is_split_into_words=True, return_tensors="pt",
+                           padding=True, truncation=True, max_length=512)
+            inputs = {k: v.to(self.device, non_blocking=True) for k, v in enc.items()}
+            with torch.autocast("cuda", dtype=torch.bfloat16, enabled=use_bf16):
+                out = self.model(**inputs, output_hidden_states=True)
+            H = out.hidden_states[self.layer].float().cpu().numpy()
+            for b, (key, words) in enumerate(chunk):
+                wid = np.array([-1 if x is None else x for x in enc.word_ids(b)])
+                keep = wid >= 0
+                sums = np.zeros((len(words), H.shape[2]), dtype=np.float64)
+                np.add.at(sums, wid[keep], H[b][keep])
+                counts = np.bincount(wid[keep], minlength=len(words))
+                vecs = np.full((len(words), H.shape[2]), np.nan, dtype=np.float32)
+                ok = counts > 0
+                vecs[ok] = (sums[ok] / counts[ok, None]).astype(np.float32)
+                self.cache[key] = vecs
+        return len(todo)
+
     def fertility(self, words):
         """Average number of sub-word pieces per word (higher = the model 'knows' the language less well)."""
         n = [len(self.tok([w], is_split_into_words=True, add_special_tokens=False)["input_ids"]) for w in words if w]
@@ -111,15 +138,19 @@ class Aligner:
 # ---------------------------------------------------------------- evaluation against the Strong's key
 def gold_links(greek_df, kjv_df):
     """Gold Greek->KJV links for one verse: Greek token i links to every KJV content token
-    whose chunk carries the same Strong's number."""
+    whose chunk carries the same Strong's number (main or alternate number)."""
+    by_strong = collections.defaultdict(list)
+    for i, (s1, s2) in enumerate(zip(greek_df.strongs, greek_df.alt_strongs)):
+        for s in {s1, s2}:
+            if isinstance(s, str) and s:
+                by_strong[s].append(i)
     gold = collections.defaultdict(set)
-    for j, row in enumerate(kjv_df.itertuples()):
-        if row.token.lower() in STOP_EN or not isinstance(row.strongs, str):
+    for j, (tok, strongs) in enumerate(zip(kjv_df.token, kjv_df.strongs)):
+        if tok.lower() in STOP_EN or not isinstance(strongs, str):
             continue
-        for s in row.strongs.split(";"):
-            for i, g in enumerate(greek_df.itertuples()):
-                if s and (g.strongs == s or g.alt_strongs == s):
-                    gold[i].add(j)
+        for s in strongs.split(";"):
+            for i in by_strong.get(s, ()):
+                gold[i].add(j)
     return gold
 
 
