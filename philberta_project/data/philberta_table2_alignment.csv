@@ -1,0 +1,7 @@
+greek_form,subset,tp,n_pred,n_tokens,n_hit,precision,recall,F1
+accentless,all content words,4357,4757,6274,4357,0.916,0.694,0.79
+accentless,anchors,365,393,477,365,0.929,0.765,0.839
+accentless,controls,60,63,80,60,0.952,0.75,0.839
+polytonic,all content words,5784,5983,6274,5784,0.967,0.922,0.944
+polytonic,anchors,457,461,477,457,0.991,0.958,0.974
+polytonic,controls,75,75,80,75,1.0,0.938,0.968

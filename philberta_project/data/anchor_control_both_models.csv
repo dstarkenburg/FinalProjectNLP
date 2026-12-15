@@ -1,0 +1,9 @@
+model,measure,anchor_mean,control_mean,gap,p_mannwhitney
+PhilBERTa,cos_G_KJV,0.76,0.7437,0.0163,0.8907
+PhilBERTa,above_floor,0.4169,0.4212,-0.0043,0.2982
+PhilBERTa,cos_KJV_DRC,0.9542,0.9575,-0.0032,0.9452
+PhilBERTa,cos_G_Lat,0.8179,0.8067,0.0113,0.4902
+XLM-R,cos_G_KJV,0.8306,0.7896,0.041,0.0002
+XLM-R,above_floor,0.0698,0.032,0.0377,0.0
+XLM-R,cos_KJV_DRC,0.9812,0.9813,-0.0,1.0
+XLM-R,cos_G_Lat,0.8357,0.8284,0.0074,0.3684
